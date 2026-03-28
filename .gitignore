@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+energy_output/
+checkpoint/
+.DS_Store
+venv/
+
+
